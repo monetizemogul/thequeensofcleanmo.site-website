@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300..700;1,300..700&family=Plus+Jakarta+Sans:ital,wght@0,300..850;1,300..850&family=Poppins:ital,wght@0,300..900;1,300..900&family=Great+Vibes&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Poppins", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-script: "Great Vibes", cursive;
+  
+  --color-gold-50: #fefdf3;
+  --color-gold-100: #fef6d1;
+  --color-gold-200: #fdec9c;
+  --color-gold-300: #fcde64;
+  --color-gold-400: #f9ca33;
+  --color-gold-500: #e7b317; /* Exact Crown Gold from the logo */
+  --color-gold-600: #cb9310;
+  --color-gold-700: #aa720e;
+  --color-gold-800: #8c5912;
+  --color-gold-900: #744812;
+
+  --color-emerald-custom-50: #eefcfb;
+  --color-emerald-custom-100: #daf9f6;
+  --color-emerald-custom-200: #a9f0e9;
+  --color-emerald-custom-300: #70e3d9;
+  --color-emerald-custom-400: #3ed0c6;
+  --color-emerald-custom-500: #29c3bd; /* Exact Logo Accent Teal */
+  --color-emerald-custom-600: #1ba09b;
+  --color-emerald-custom-700: #1b817d;
+  --color-emerald-custom-800: #1a6764;
+  --color-emerald-custom-900: #195553;
+
+  --color-brand-purple-50: #f9f5fd;
+  --color-brand-purple-100: #f3e9fb;
+  --color-brand-purple-200: #e7d3f8;
+  --color-brand-purple-300: #d4aff2;
+  --color-brand-purple-400: #ba7cea;
+  --color-brand-purple-500: #963dc8; /* Exact Logo Primary Purple */
+  --color-brand-purple-600: #7e2ba9;
+  --color-brand-purple-700: #67208a;
+  --color-brand-purple-800: #571b72;
+  --color-brand-purple-900: #4a195f;
+
+  --color-royal-dark: #12041e; /* Deep rich majestic purple-black */
+}
+
+/* Custom premium aesthetic details */
+body {
+  font-family: var(--font-sans);
+  background-color: #faf9f6; /* Off-white luxury background */
+  color: #1f2937;
+  scroll-behavior: smooth;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Range input premium skinning */
+input[type="range"] {
+  accent-color: var(--color-gold-500);
+}
+
